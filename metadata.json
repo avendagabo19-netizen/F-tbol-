@@ -1,0 +1,6 @@
+{
+  "name": "ELITE FC 27",
+  "description": "Juego de fútbol estilo FC Mobile con más y mejores cartas coleccionables, sobres cinematográficos, entrenamiento de jugadores, editor de escudos SVG por capas, ojeador táctico IA y jugabilidad 60fps ultra fluida.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

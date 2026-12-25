@@ -1,0 +1,10 @@
+{
+  "name": "ELITE FC 27 — Fútbol Ultimate",
+  "short_name": "ELITE FC 27",
+  "description": "Juego de fútbol estilo FC Mobile en modo horizontal con 15,000+ cartas hasta 120 GRL.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#060b10",
+  "theme_color": "#10b981"
+}
